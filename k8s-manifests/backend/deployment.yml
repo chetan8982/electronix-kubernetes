@@ -21,7 +21,7 @@ spec:
 
       containers:
       - name: backend
-        image: vishalv26/electronix-backend:v2
+        image: chetan19021998/electronix-backend:v1
         imagePullPolicy: Always
 
         ports:
@@ -35,7 +35,7 @@ spec:
           value: "production"
 
         - name: CLIENT_URL
-          value: "http://44.193.74.157:30080"
+          value: "http://54.156.146.115:30080"
 
         - name: DB_HOST
           value: "mysql"
